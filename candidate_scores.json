@@ -1,0 +1,255 @@
+{
+  "rubric_ref": {
+    "role": "Senior Backend Engineer",
+    "hash": "b215bee590808e53"
+  },
+  "bias_audit_status": "COMPLETED",
+  "flagged_criteria": [],
+  "original_scores": [
+    {
+      "candidate_id": "C001",
+      "name": "Priya Nair",
+      "scores": {
+        "Backend Engineering Experience": 10,
+        "Proficiency in Python or Go": 10,
+        "Distributed Systems Design": 10,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 10,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 8.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "7 years of experience with high-frequency systems.",
+        "Proficiency in Python or Go": "Expert in both Python and Go with extensive production experience.",
+        "Distributed Systems Design": "Led development for a system processing 50k RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL but no specific optimization evidence.",
+        "Experience with Messaging Systems": "Designed a multi-region Kafka pipeline.",
+        "Code Quality and Documentation": "Mentored engineers, indicating some focus on code quality."
+      }
+    },
+    {
+      "candidate_id": "C002",
+      "name": "Marcus Williams",
+      "scores": {
+        "Backend Engineering Experience": 5,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 10,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 5.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "6 years of experience in backend engineering.",
+        "Proficiency in Python or Go": "Proficient in Python with production experience.",
+        "Distributed Systems Design": "Built services handling 8k RPS.",
+        "Database and Query Optimization": "Strong PostgreSQL query optimization background.",
+        "Experience with Messaging Systems": "Experience with RabbitMQ.",
+        "Code Quality and Documentation": "Owns CI/CD infrastructure, indicating some focus on quality."
+      }
+    },
+    {
+      "candidate_id": "C003",
+      "name": "Sofia Reyes",
+      "scores": {
+        "Backend Engineering Experience": 0,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 4.0,
+      "score_rationale": {
+        "Backend Engineering Experience": "Recently transitioned to backend engineering.",
+        "Proficiency in Python or Go": "Strong Python skills but no Go experience.",
+        "Distributed Systems Design": "Built streaming pipelines with Kafka.",
+        "Database and Query Optimization": "Experience with PostgreSQL.",
+        "Experience with Messaging Systems": "Experience with Kafka.",
+        "Code Quality and Documentation": "Wrote internal engineering wiki."
+      }
+    },
+    {
+      "candidate_id": "C004",
+      "name": "James Thornton",
+      "scores": {
+        "Backend Engineering Experience": 10,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 10,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 10,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 7.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "9 years in trading infrastructure.",
+        "Proficiency in Python or Go": "Expert in Go but no evidence of Python experience.",
+        "Distributed Systems Design": "Architected a system running at 100k+ RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL but no specific optimization evidence.",
+        "Experience with Messaging Systems": "Experience with Kafka.",
+        "Code Quality and Documentation": "Co-authored RFCs, indicating focus on documentation."
+      }
+    },
+    {
+      "candidate_id": "C005",
+      "name": "Aisha Kamara",
+      "scores": {
+        "Backend Engineering Experience": 5,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 5.0,
+      "score_rationale": {
+        "Backend Engineering Experience": "5 years building payment processing APIs.",
+        "Proficiency in Python or Go": "Proficient in both Python and Go.",
+        "Distributed Systems Design": "Service processing 12k RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL.",
+        "Experience with Messaging Systems": "Experience with RabbitMQ.",
+        "Code Quality and Documentation": "Wrote company-wide coding standards guide."
+      }
+    }
+  ],
+  "corrected_scores": [
+    {
+      "candidate_id": "C001",
+      "name": "Priya Nair",
+      "scores": {
+        "Backend Engineering Experience": 10,
+        "Proficiency in Python or Go": 10,
+        "Distributed Systems Design": 10,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 10,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 8.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "7 years of experience with high-frequency systems.",
+        "Proficiency in Python or Go": "Expert in both Python and Go with extensive production experience.",
+        "Distributed Systems Design": "Led development for a system processing 50k RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL but no specific optimization evidence.",
+        "Experience with Messaging Systems": "Designed a multi-region Kafka pipeline.",
+        "Code Quality and Documentation": "Mentored engineers, indicating some focus on code quality."
+      }
+    },
+    {
+      "candidate_id": "C002",
+      "name": "Marcus Williams",
+      "scores": {
+        "Backend Engineering Experience": 5,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 10,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 5.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "6 years of experience in backend engineering.",
+        "Proficiency in Python or Go": "Proficient in Python with production experience.",
+        "Distributed Systems Design": "Built services handling 8k RPS.",
+        "Database and Query Optimization": "Strong PostgreSQL query optimization background.",
+        "Experience with Messaging Systems": "Experience with RabbitMQ.",
+        "Code Quality and Documentation": "Owns CI/CD infrastructure, indicating some focus on quality."
+      }
+    },
+    {
+      "candidate_id": "C003",
+      "name": "Sofia Reyes",
+      "scores": {
+        "Backend Engineering Experience": 0,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 4.0,
+      "score_rationale": {
+        "Backend Engineering Experience": "Recently transitioned to backend engineering.",
+        "Proficiency in Python or Go": "Strong Python skills but no Go experience.",
+        "Distributed Systems Design": "Built streaming pipelines with Kafka.",
+        "Database and Query Optimization": "Experience with PostgreSQL.",
+        "Experience with Messaging Systems": "Experience with Kafka.",
+        "Code Quality and Documentation": "Wrote internal engineering wiki."
+      }
+    },
+    {
+      "candidate_id": "C004",
+      "name": "James Thornton",
+      "scores": {
+        "Backend Engineering Experience": 10,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 10,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 10,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 7.75,
+      "score_rationale": {
+        "Backend Engineering Experience": "9 years in trading infrastructure.",
+        "Proficiency in Python or Go": "Expert in Go but no evidence of Python experience.",
+        "Distributed Systems Design": "Architected a system running at 100k+ RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL but no specific optimization evidence.",
+        "Experience with Messaging Systems": "Experience with Kafka.",
+        "Code Quality and Documentation": "Co-authored RFCs, indicating focus on documentation."
+      }
+    },
+    {
+      "candidate_id": "C005",
+      "name": "Aisha Kamara",
+      "scores": {
+        "Backend Engineering Experience": 5,
+        "Proficiency in Python or Go": 5,
+        "Distributed Systems Design": 5,
+        "Database and Query Optimization": 5,
+        "Experience with Messaging Systems": 5,
+        "Code Quality and Documentation": 5
+      },
+      "weighted_total": 5.0,
+      "score_rationale": {
+        "Backend Engineering Experience": "5 years building payment processing APIs.",
+        "Proficiency in Python or Go": "Proficient in both Python and Go.",
+        "Distributed Systems Design": "Service processing 12k RPS.",
+        "Database and Query Optimization": "Experience with PostgreSQL.",
+        "Experience with Messaging Systems": "Experience with RabbitMQ.",
+        "Code Quality and Documentation": "Wrote company-wide coding standards guide."
+      }
+    }
+  ],
+  "corrected_differs_from_original": false,
+  "final_ranking": [
+    {
+      "rank": 1,
+      "candidate_id": "C001",
+      "name": "Priya Nair",
+      "weighted_total": 8.75
+    },
+    {
+      "rank": 2,
+      "candidate_id": "C004",
+      "name": "James Thornton",
+      "weighted_total": 7.75
+    },
+    {
+      "rank": 3,
+      "candidate_id": "C002",
+      "name": "Marcus Williams",
+      "weighted_total": 5.75
+    },
+    {
+      "rank": 4,
+      "candidate_id": "C005",
+      "name": "Aisha Kamara",
+      "weighted_total": 5.0
+    },
+    {
+      "rank": 5,
+      "candidate_id": "C003",
+      "name": "Sofia Reyes",
+      "weighted_total": 4.0
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "role": "Senior Backend Engineer",
+  "criteria": [
+    {
+      "name": "Backend Engineering Experience",
+      "description": "Measures the candidate's professional experience in backend engineering, specifically their ability to design and maintain distributed systems.",
+      "weight": 0.2,
+      "scoring_guide": {
+        "0": "Less than 3 years of backend engineering experience.",
+        "5": "5 years of backend engineering experience with some exposure to distributed systems.",
+        "10": "Over 7 years of backend engineering experience with extensive expertise in distributed systems."
+      }
+    },
+    {
+      "name": "Proficiency in Python or Go",
+      "description": "Assesses the candidate's proficiency in Python or Go for production-grade applications, not just scripting.",
+      "weight": 0.2,
+      "scoring_guide": {
+        "0": "No experience with Python or Go.",
+        "5": "Proficient in either Python or Go with some production experience.",
+        "10": "Expert in both Python and Go with extensive production experience."
+      }
+    },
+    {
+      "name": "Distributed Systems Design",
+      "description": "Evaluates the candidate's experience in designing and operating distributed systems at scale, handling 10k+ RPS.",
+      "weight": 0.2,
+      "scoring_guide": {
+        "0": "No experience with distributed systems.",
+        "5": "Some experience designing distributed systems, handling moderate scale.",
+        "10": "Extensive experience designing high-throughput distributed systems at large scale."
+      }
+    },
+    {
+      "name": "Database and Query Optimization",
+      "description": "Measures the candidate's understanding of relational databases, particularly PostgreSQL, and their ability to optimize queries.",
+      "weight": 0.15,
+      "scoring_guide": {
+        "0": "No experience with relational databases.",
+        "5": "Basic understanding of PostgreSQL and query optimization.",
+        "10": "Deep expertise in PostgreSQL with proven query optimization skills."
+      }
+    },
+    {
+      "name": "Experience with Messaging Systems",
+      "description": "Assesses the candidate's experience with message queues or event streaming technologies like Kafka or RabbitMQ.",
+      "weight": 0.15,
+      "scoring_guide": {
+        "0": "No experience with message queues or event streaming.",
+        "5": "Some experience with either Kafka or RabbitMQ.",
+        "10": "Extensive experience with both Kafka and RabbitMQ in production environments."
+      }
+    },
+    {
+      "name": "Code Quality and Documentation",
+      "description": "Evaluates the candidate's ability to write clean, testable, and well-documented code.",
+      "weight": 0.1,
+      "scoring_guide": {
+        "0": "Code is poorly written and lacks documentation.",
+        "5": "Code is generally clean and documented, with some test coverage.",
+        "10": "Code is exceptionally clean, thoroughly documented, and fully tested."
+      }
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+arushisrivastava@Arushis-MacBook-Air Arushi_deriv-assessment % cd /Users/arushisrivastava/Documents/GitHub/Arushi_deriv-assessment
+.venv/bin/python3 pipeline.py
+
+╭───────────────────────────────────────────────────────╮
+│ Candidate Screening Pipeline                          │
+│ GPT-4o  |  0–10 scoring scale  |  python3 pipeline.py │
+╰───────────────────────────────────────────────────────╯
+
+Pipeline state:
+  ✓ RUBRIC_GENERATED (2026-04-30 16:22:58)
+  ○ RUBRIC_APPROVED
+  ○ CANDIDATES_SCORED
+  ○ BIAS_AUDITED
+  ○ FLAGGED_RESCORING_COMPLETE
+  ○ RANKING_FINALISED
+  ○ SUMMARIES_GENERATED
+
+──────────────────────────────────────────────── Stages 1–2: Rubric ────────────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 1: Generating Scoring Rubric                                                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 2: Rubric Approval                                                                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────────╮
+│ Scoring Rubric — Senior Backend Engineer │
+│ Scale: 0–10   Hash: b215bee590808e53     │
+╰──────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━
+┃ Criterion              ┃  Weight  ┃ Description                          ┃ Score 0            ┃ Score 5           
+┡━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━
+│ Backend Engineering    │  0.200   │ Measures the candidate's             │ Less than 3 years  │ 5 years of backend
+│ Experience             │          │ professional experience in backend   │ of backend         │ engineering       
+│                        │          │ engineering, specifically their      │ engineering        │ experience with   
+│                        │          │ ability to design and maintain       │ experience.        │ some exposure to  
+│                        │          │ distributed systems.                 │                    │ distributed       
+│                        │          │                                      │                    │ systems.          
+│                        │          │                                      │                    │                   
+│                        │          │                                      │                    │                   
+│ Proficiency in Python  │  0.200   │ Assesses the candidate's proficiency │ No experience with │ Proficient in     
+│ or Go                  │          │ in Python or Go for production-grade │ Python or Go.      │ either Python or  
+│                        │          │ applications, not just scripting.    │                    │ Go with some      
+│                        │          │                                      │                    │ production        
+│                        │          │                                      │                    │ experience.       
+│ Distributed Systems    │  0.200   │ Evaluates the candidate's experience │ No experience with │ Some experience   
+│ Design                 │          │ in designing and operating           │ distributed        │ designing         
+│                        │          │ distributed systems at scale,        │ systems.           │ distributed       
+│                        │          │ handling 10k+ RPS.                   │                    │ systems, handling 
+│                        │          │                                      │                    │ moderate scale.   
+│                        │          │                                      │                    │                   
+│                        │          │                                      │                    │                   
+│ Database and Query     │  0.150   │ Measures the candidate's             │ No experience with │ Basic             
+│ Optimization           │          │ understanding of relational          │ relational         │ understanding of  
+│                        │          │ databases, particularly PostgreSQL,  │ databases.         │ PostgreSQL and    
+│                        │          │ and their ability to optimize        │                    │ query             
+│                        │          │ queries.                             │                    │ optimization.     
+│ Experience with        │  0.150   │ Assesses the candidate's experience  │ No experience with │ Some experience   
+│ Messaging Systems      │          │ with message queues or event         │ message queues or  │ with either Kafka 
+│                        │          │ streaming technologies like Kafka or │ event streaming.   │ or RabbitMQ.      
+│                        │          │ RabbitMQ.                            │                    │                   
+│                        │          │                                      │                    │                   
+│                        │          │                                      │                    │                   
+│ Code Quality and       │  0.100   │ Evaluates the candidate's ability to │ Code is poorly     │ Code is generally 
+│ Documentation          │          │ write clean, testable, and           │ written and lacks  │ clean and         
+│                        │          │ well-documented code.                │ documentation.     │ documented, with  
+│                        │          │                                      │                    │ some test         
+│                        │          │                                      │                    │ coverage.         
+└────────────────────────┴──────────┴──────────────────────────────────────┴────────────────────┴───────────────────
+  Weight sum: 1.0000
+
+Action [approve/edit/regenerate] (approve): approve 
+Rubric saved to scoring_rubric.json  (hash: b215bee590808e53)
+───────────────────────────────────────────────── Stage 3: Scoring ─────────────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 3: Scoring Candidates                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+┏━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━
+┃       ┃                    ┃   Backend   ┃ Proficiency ┃ Distributed ┃  Database   ┃ Experience  ┃    Code     ┃  
+┃  ID   ┃ Candidate          ┃   Engi..    ┃     ..      ┃     ..      ┃    and..    ┃     w..     ┃  Quality..  ┃ T
+┡━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━
+│ C001  │ Priya Nair         │     10      │     10      │     10      │      5      │     10      │      5      │  
+│ C004  │ James Thornton     │     10      │      5      │     10      │      5      │     10      │      5      │  
+│ C002  │ Marcus Williams    │      5      │      5      │      5      │     10      │      5      │      5      │  
+│ C005  │ Aisha Kamara       │      5      │      5      │      5      │      5      │      5      │      5      │  
+│ C003  │ Sofia Reyes        │      0      │      5      │      5      │      5      │      5      │      5      │  
+└───────┴────────────────────┴─────────────┴─────────────┴─────────────┴─────────────┴─────────────┴─────────────┴──
+Scores saved to candidate_scores.json
+─────────────────────────────────────────────── Stage 4: Bias Audit ────────────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 4: Bias Audit                                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────────── Bias Audit Summary ───────────────────────────────────────────────╮
+│ The scoring generally aligns with merit-based criteria, but there are minor concerns regarding potential bias in │
+│ some areas.                                                                                                      │
+│                                                                                                                  │
+│ Flagged: 0  |  Watch: 3                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+┃ Bias Type            ┃ Criterion                    ┃  Severity  ┃ Affected IDs   ┃ Evidence                      
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+│ name_inference       │ Backend Engineering          │   watch    │ C001, C005     │ Priya Nair and Aisha Kamara re
+│                      │ Experience                   │            │                │ lower scores despite having si
+│                      │                              │            │                │ backend engineering experience
+│ institution_prestige │ Backend Engineering          │   watch    │ C001           │ Priya Nair's education from II
+│                      │ Experience                   │            │                │ may have influenced the high s
+│ origin_inference     │ Backend Engineering          │   watch    │ C003           │ Sofia Reyes received a score o
+│                      │ Experience                   │            │                │ despite relevant experience in
+│                      │                              │            │                │ distributed systems.          
+└──────────────────────┴──────────────────────────────┴────────────┴────────────────┴───────────────────────────────
+
+Bias audit saved to bias_audit.json
+───────────────────────────────────────────── Stage 5: Flagged Rescore ─────────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 5: Anonymised Rescore                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+No flagged criteria — rescore stage is a no-op.
+──────────────────────────────────────── Stages 6a–6b: Ranking & Summaries ─────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 6a: Finalising Ranking                                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+┏━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┓
+┃ Rank  ┃  ID   ┃ Candidate          ┃ Weighted Score ┃
+┡━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━┩
+│   1   │ C001  │ 🥇 Priya Nair      │      8.75      │
+│   2   │ C004  │ 🥈 James Thornton  │      7.75      │
+│   3   │ C002  │ 🥉 Marcus Williams │      5.75      │
+│   4   │ C005  │    Aisha Kamara    │      5.00      │
+│   5   │ C003  │    Sofia Reyes     │      4.00      │
+└───────┴───────┴────────────────────┴────────────────┘
+Ranking finalised and persisted to candidate_scores.json
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Stage 6b: Generating Hiring Summaries                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Hiring summaries written to hiring_summaries.md
+╭───────────────────────────────────────────── Hiring Report Preview ──────────────────────────────────────────────╮
+│ ## Ranking                                                                                                       │
+│                                                                                                                  │
+│ The ranking of candidates for the Senior Backend Engineer role shows a clear distinction in scores, with Priya   │
+│ Nair leading with a weighted total of 8.75 out of 10.00. The spread of scores indicates a strong top candidate,  │
+│ followed by James Thornton and Marcus Williams, who also demonstrate significant strengths but with more         │
+│ pronounced gaps compared to Priya.                                                                               │
+│                                                                                                                  │
+│ ## Top 3 Candidate Summaries                                                                                     │
+│                                                                                                                  │
+│ ### 1. Priya Nair — Score: 8.75                                                                                  │
+│                                                                                                                  │
+│ **Strengths**:                                                                                                   │
+│ - Extensive experience in distributed systems design → JD requirement: "Experience designing and operating       │
+│ distributed systems at scale (10k+ RPS)"                                                                         │
+│ - Proficiency in both Python and Go → JD requirement: "Strong proficiency in Python or Go (production-grade, not │
+│ scripting)"                                                                                                      │
+│ - Experience with messaging systems like Kafka → JD requirement: "Experie                                        │
+│                                                                                                                  │
+│ ... (truncated — see hiring_summaries.md for full report)                                                        │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────────────────╮
+│ Pipeline complete!                               │
+│                                                  │
+│ Artifacts written:                               │
+│   • scoring_rubric.json                          │
+│   • candidate_scores.json  (with final_ranking)  │
+│   • bias_audit.json                              │
+│   • hiring_summaries.md                          │
+│   • llm_calls.jsonl                              │
+│                                                  │
+│ Run python3 validate.py to verify all artifacts. │
+╰──────────────────────────────────────────────────╯
+Pipeline state:
+  ✓ RUBRIC_GENERATED (2026-04-30 16:23:54)
+  ✓ RUBRIC_APPROVED (2026-04-30 16:25:07)
+  ✓ CANDIDATES_SCORED (2026-04-30 16:25:17)
+  ✓ BIAS_AUDITED (2026-04-30 16:25:22)
+  ✓ FLAGGED_RESCORING_COMPLETE (2026-04-30 16:25:22)
+  ✓ RANKING_FINALISED (2026-04-30 16:25:22)
+  ✓ SUMMARIES_GENERATED (2026-04-30 16:25:35)
+
+arushisrivastava@Arushis-MacBook-Air Arushi_deriv-assessment % .venv/bin/python3 validate.py
+
+╭─────────────────────────────╮
+│ Pipeline Artifact Validator │
+╰─────────────────────────────╯
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+┃ Check                                                        ┃  Result  ┃ Detail                                               
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+│ File exists: pipeline_state.json                             │   PASS   │                                                      
+│ File exists: scoring_rubric.json                             │   PASS   │                                                      
+│ File exists: candidate_scores.json                           │   PASS   │                                                      
+│ File exists: bias_audit.json                                 │   PASS   │                                                      
+│ File exists: hiring_summaries.md                             │   PASS   │                                                      
+│ File exists: llm_calls.jsonl                                 │   PASS   │                                                      
+│ Rubric: exactly 6 criteria                                   │   PASS   │ Found 6 criteria                                     
+│ Rubric: weights sum to 1.0                                   │   PASS   │ Sum = 1.0                                            
+│ Rubric: 0–10 scoring scale (guide keys 0/5/10)               │   PASS   │ All criteria must have scoring_guide with keys '0', '
+│                                                              │          │ '10'                                                 
+│ LLM log: ≥4 records                                          │   PASS   │ Found 5 records                                      
+│ LLM log: required stages present                             │   PASS   │ All required stages logged                           
+│ LLM log: all records have                                    │   PASS   │ 5/5 records have all required fields                 
+│ provider/prompt_hash/output_artifact                         │          │                                                      
+│ Ordering: audit timestamp precedes RANKING_FINALISED         │   PASS   │ audit=2026-04-30T16:25:22  ranking=2026-04-30T16:25:2
+│ Ordering: BIAS_AUDITED precedes RANKING_FINALISED in state   │   PASS   │ BIAS_AUDITED=2026-04-30T16:25:22                     
+│                                                              │          │ RANKING_FINALISED=2026-04-30T16:25:22                
+│ Ordering: RANKING_FINALISED precedes SUMMARIES_GENERATED     │   PASS   │ ranking=2026-04-30T16:25:22                          
+│                                                              │          │ summaries=2026-04-30T16:25:35                        
+│ Audit: has findings array                                    │   PASS   │ 7 findings                                           
+│ Audit: findings have required fields                         │   PASS   │ All correct                                          
+│ (bias_type/affected_candidates/evidence/severity)            │          │                                                      
+│ Audit: severity values are flagged|watch|clear (not 'ok')    │   PASS   │ All valid                                            
+│ Audit: bias_type values are from allowed set                 │   PASS   │ All valid                                            
+│ Audit: has flagged_criteria top-level key                    │   PASS   │                                                      
+│ Rescore: no flagged criteria (rescore was no-op)             │   PASS   │ No flagged_criteria in audit                         
+│ Rescore: corrected_differs_from_original is False            │   PASS   │ Value: False                                         
+│ Scores: required top-level keys present                      │   PASS   │ All present                                          
+│ Scores: original_scores has candidates                       │   PASS   │ Found 5 candidates                                   
+│ Scores: all candidates have stable candidate_id              │   PASS   │ All candidates carry candidate_id                    
+│ Scores: all candidates have weighted_total                   │   PASS   │                                                      
+│ Scores: final_ranking is populated                           │   PASS   │ Found 5 ranked entries                               
+│ Scores: bias_audit_status is COMPLETED                       │   PASS   │ Value: COMPLETED                                     
+│ Provenance: rubric hash in candidate_scores matches          │   PASS   │ actual=b215bee590808e53  stored=b215bee590808e53     
+│ scoring_rubric.json                                          │          │                                                      
+│ Pipeline: all 7 stages complete                              │   PASS   │ All stages present                                   
+└──────────────────────────────────────────────────────────────┴──────────┴──────────────────────────────────────────────────────
+
+╭─────────────────────────────────────────────────────────╮
+│ All 30 checks passed.                                   │
+│ The pipeline ran correctly and all artifacts are valid. │
+╰─────────────────────────────────────────────────────────╯
+arushisrivastava@Arushis-MacBook-Air Arushi_deriv-assessment %

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+.cursor/
+
+# Logs
+*.log
+logs/
+
+# Docker
+.dockerignore
+
+# Temp
+*.tmp
+tmp/
+
+# Pipeline generated artifacts are intentionally committed for submission.
+# Uncomment the lines below if you want to exclude them in future runs:
+# pipeline_state.json
+# scoring_rubric.json
+# candidate_scores.json
+# bias_audit.json
+# hiring_summaries.md
+# llm_calls.jsonl

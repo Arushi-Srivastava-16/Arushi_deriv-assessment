@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import re
@@ -10,6 +11,7 @@ load_dotenv()
 
 _client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 MODEL = os.getenv("MODEL", "gpt-4o")
+PROVIDER = "openai"
 JSONL_LOG = "llm_calls.jsonl"
 
 
@@ -24,6 +26,10 @@ def _parse_json_response(text: str) -> dict | list:
     return json.loads(_strip_fences(text))
 
 
+def _prompt_hash(prompt: str) -> str:
+    return hashlib.sha256(prompt.encode("utf-8")).hexdigest()[:16]
+
+
 def _append_log(record: dict) -> None:
     with open(JSONL_LOG, "a", encoding="utf-8") as f:
         f.write(json.dumps(record) + "\n")
@@ -35,6 +41,7 @@ def call_llm(
     input_artifacts: dict | None = None,
     candidate_names_included: bool = True,
     parse_json: bool = True,
+    output_artifact: str = "",
 ) -> str | dict | list:
     """
     Central LLM call function. All OpenAI calls in the pipeline go through here.
@@ -45,6 +52,7 @@ def call_llm(
         input_artifacts: Dict of artifact names → values included as context.
         candidate_names_included: Whether the prompt/artifacts contain real candidate names.
         parse_json: If True, attempts to parse response as JSON and retries once on failure.
+        output_artifact: Name of the artifact file this call writes (for logging).
 
     Returns:
         Parsed JSON (dict or list) if parse_json=True, otherwise raw string.
@@ -92,11 +100,12 @@ def call_llm(
         {
             "stage": stage,
             "timestamp": datetime.now(timezone.utc).isoformat(),
+            "provider": PROVIDER,
             "model": MODEL,
+            "prompt_hash": _prompt_hash(prompt),
+            "output_artifact": output_artifact,
             "candidate_names_included": candidate_names_included,
             "input_artifacts": list(input_artifacts.keys()) if input_artifacts else [],
-            "prompt_preview": prompt[:300],
-            "response_preview": raw[:300] if isinstance(raw, str) else str(result)[:300],
         }
     )
 

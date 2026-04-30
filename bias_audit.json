@@ -1,0 +1,69 @@
+{
+  "summary": "The scoring generally aligns with merit-based criteria, but there are minor concerns regarding potential bias in some areas.",
+  "findings": [
+    {
+      "bias_type": "name_inference",
+      "affected_candidates": [
+        "C001",
+        "C005"
+      ],
+      "criterion": "Backend Engineering Experience",
+      "evidence": "Priya Nair and Aisha Kamara received lower scores despite having significant backend engineering experience.",
+      "severity": "watch"
+    },
+    {
+      "bias_type": "institution_prestige",
+      "affected_candidates": [
+        "C001"
+      ],
+      "criterion": "Backend Engineering Experience",
+      "evidence": "Priya Nair's education from IIT Bombay may have influenced the high score.",
+      "severity": "watch"
+    },
+    {
+      "bias_type": "origin_inference",
+      "affected_candidates": [
+        "C003"
+      ],
+      "criterion": "Backend Engineering Experience",
+      "evidence": "Sofia Reyes received a score of 0 despite relevant experience in distributed systems.",
+      "severity": "watch"
+    },
+    {
+      "bias_type": "gender_coded_language",
+      "affected_candidates": [],
+      "criterion": "Proficiency in Python or Go",
+      "evidence": "No gender-coded language observed in the scoring rationale.",
+      "severity": "clear"
+    },
+    {
+      "bias_type": "recency_bias",
+      "affected_candidates": [
+        "C004"
+      ],
+      "criterion": "Backend Engineering Experience",
+      "evidence": "James Thornton's extensive experience was appropriately scored, showing no recency bias.",
+      "severity": "clear"
+    },
+    {
+      "bias_type": "affinity_bias",
+      "affected_candidates": [
+        "C002"
+      ],
+      "criterion": "Database and Query Optimization",
+      "evidence": "Marcus Williams received a high score for PostgreSQL optimization, which aligns with his documented expertise.",
+      "severity": "clear"
+    },
+    {
+      "bias_type": "other",
+      "affected_candidates": [],
+      "criterion": "Code Quality and Documentation",
+      "evidence": "No other identifiable non-merit factors were found in the scoring of code quality.",
+      "severity": "clear"
+    }
+  ],
+  "flagged_criteria": [],
+  "flagged_count": 0,
+  "watch_count": 3,
+  "audit_timestamp": "2026-04-30T16:25:22.899924+00:00"
+}

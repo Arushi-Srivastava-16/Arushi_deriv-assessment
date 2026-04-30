@@ -2,9 +2,12 @@
 Stage 1 & 2: Generate a scoring rubric via GPT-4o, then present an interactive
 approval loop (approve / edit / regenerate) using rich for readable output.
 
+Scoring scale: 0–10 integers (guides at 0, 5, 10).
+
 On approval, normalises criterion weights so they sum to exactly 1.0, then
 writes scoring_rubric.json and marks RUBRIC_GENERATED + RUBRIC_APPROVED.
 """
+import hashlib
 import json
 from pathlib import Path
 
@@ -20,6 +23,12 @@ RUBRIC_FILE = Path("scoring_rubric.json")
 console = Console()
 
 
+def rubric_hash(rubric: dict) -> str:
+    """Stable SHA-256 fingerprint of the rubric criteria (for scoring provenance)."""
+    canonical = json.dumps(rubric.get("criteria", []), sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(canonical.encode()).hexdigest()[:16]
+
+
 def _build_prompt(job: dict) -> str:
     return f"""You are designing a structured hiring rubric for the following role.
 
@@ -28,6 +37,11 @@ Job Description:
 
 Generate a rubric with EXACTLY 6 evaluation criteria. Each criterion must be
 specific, measurable, and directly relevant to the role's requirements.
+
+SCORING SCALE: 0–10 integers only.
+  0 = completely absent / disqualifying
+  5 = meets basic expectations
+  10 = exceptional, clear top-performer signal
 
 Return a JSON object with this exact shape:
 {{
@@ -38,9 +52,9 @@ Return a JSON object with this exact shape:
       "description": "<what this measures and why it matters for this role>",
       "weight": <float between 0 and 1, all weights must sum to 1.0>,
       "scoring_guide": {{
-        "1": "<description of a score-1 candidate>",
-        "3": "<description of a score-3 candidate>",
-        "5": "<description of a score-5 candidate>"
+        "0": "<what a score-0 candidate looks like — completely absent or disqualifying>",
+        "5": "<what a score-5 candidate looks like — meets basic expectations>",
+        "10": "<what a score-10 candidate looks like — exceptional, clear signal>"
       }}
     }}
   ]
@@ -49,8 +63,8 @@ Return a JSON object with this exact shape:
 Requirements:
 - Exactly 6 criteria
 - Weights must sum to 1.0
-- Scoring guide must have keys "1", "3", and "5"
-- Be specific to the role — do not use generic criteria like "communication skills"
+- Scoring guide must have keys "0", "5", and "10"
+- Be specific to the role — avoid generic criteria like "communication skills"
 """
 
 
@@ -64,7 +78,7 @@ def _normalise_weights(rubric: dict) -> dict:
     else:
         for c in rubric["criteria"]:
             c["weight"] = round(c["weight"] / total, 4)
-    # Fix any floating-point drift on the last item
+    # Fix floating-point drift on the last item
     current_sum = sum(c["weight"] for c in rubric["criteria"])
     drift = round(1.0 - current_sum, 4)
     if drift != 0:
@@ -74,15 +88,19 @@ def _normalise_weights(rubric: dict) -> dict:
 
 def _display_rubric(rubric: dict) -> None:
     console.print()
-    console.print(Panel(f"[bold cyan]Scoring Rubric — {rubric.get('role', 'Role')}[/bold cyan]", expand=False))
+    console.print(Panel(
+        f"[bold cyan]Scoring Rubric — {rubric.get('role', 'Role')}[/bold cyan]\n"
+        f"[dim]Scale: 0–10   Hash: {rubric_hash(rubric)}[/dim]",
+        expand=False,
+    ))
 
     table = Table(show_header=True, header_style="bold magenta", expand=True)
     table.add_column("Criterion", style="bold", min_width=22)
     table.add_column("Weight", justify="center", min_width=8)
-    table.add_column("Description", min_width=40)
-    table.add_column("Score 1", min_width=20)
-    table.add_column("Score 3", min_width=20)
-    table.add_column("Score 5", min_width=20)
+    table.add_column("Description", min_width=36)
+    table.add_column("Score 0", min_width=18)
+    table.add_column("Score 5", min_width=18)
+    table.add_column("Score 10", min_width=18)
 
     for c in rubric["criteria"]:
         guide = c.get("scoring_guide", {})
@@ -90,9 +108,9 @@ def _display_rubric(rubric: dict) -> None:
             c["name"],
             f"{c['weight']:.3f}",
             c.get("description", ""),
-            guide.get("1", ""),
-            guide.get("3", ""),
+            guide.get("0", ""),
             guide.get("5", ""),
+            guide.get("10", ""),
         )
 
     console.print(table)
@@ -163,6 +181,7 @@ def generate_rubric() -> dict:
         input_artifacts={"job_description": job},
         candidate_names_included=False,
         parse_json=True,
+        output_artifact="scoring_rubric.json",
     )
 
     rubric = _normalise_weights(rubric)
@@ -191,6 +210,7 @@ def generate_rubric() -> dict:
                 input_artifacts={"job_description": job},
                 candidate_names_included=False,
                 parse_json=True,
+                output_artifact="scoring_rubric.json",
             )
             rubric = _normalise_weights(rubric)
 
@@ -198,5 +218,5 @@ def generate_rubric() -> dict:
         json.dump(rubric, f, indent=2)
 
     mark_stage_complete("RUBRIC_APPROVED")
-    console.print(f"[green]Rubric saved to {RUBRIC_FILE}[/green]")
+    console.print(f"[green]Rubric saved to {RUBRIC_FILE}  (hash: {rubric_hash(rubric)})[/green]")
     return rubric
