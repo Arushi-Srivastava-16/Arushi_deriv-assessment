@@ -1,0 +1,28 @@
+{
+  "role": "Senior Backend Engineer",
+  "team": "Platform Infrastructure",
+  "location": "Remote (APAC/EMEA overlap preferred)",
+  "summary": "We are looking for a Senior Backend Engineer to design, build, and maintain high-throughput distributed services that power our core trading platform. You will own critical services end-to-end, mentor junior engineers, and drive architectural decisions.",
+  "requirements": [
+    "5+ years of professional backend engineering experience",
+    "Strong proficiency in Python or Go (production-grade, not scripting)",
+    "Experience designing and operating distributed systems at scale (10k+ RPS)",
+    "Solid understanding of relational databases (PostgreSQL preferred) and query optimisation",
+    "Experience with message queues or event streaming (Kafka, RabbitMQ, or similar)",
+    "Demonstrated ability to write clean, testable, well-documented code",
+    "Comfortable with Linux, containers (Docker), and CI/CD pipelines"
+  ],
+  "nice_to_haves": [
+    "Experience in fintech, trading, or real-time data processing domains",
+    "Familiarity with Kubernetes and infrastructure-as-code (Terraform)",
+    "Contributions to open-source projects",
+    "Prior experience mentoring or leading a small team"
+  ],
+  "responsibilities": [
+    "Design and implement scalable microservices and APIs",
+    "Participate in on-call rotation and drive post-mortem culture",
+    "Collaborate cross-functionally with product, data, and DevOps teams",
+    "Review code and mentor junior engineers",
+    "Contribute to architectural RFCs and technical roadmap"
+  ]
+}

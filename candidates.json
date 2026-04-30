@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Priya Nair",
+    "years_experience": 7,
+    "current_title": "Senior Software Engineer",
+    "current_company": "FinEdge Technologies",
+    "education": "B.Tech Computer Science, IIT Bombay",
+    "skills": ["Python", "Go", "PostgreSQL", "Kafka", "Kubernetes", "Docker", "Terraform"],
+    "background": "Led backend development for a high-frequency order matching engine processing 50k RPS. Designed a multi-region Kafka pipeline for real-time trade reconciliation. Mentored a team of 4 junior engineers. Active open-source contributor to the Apache Kafka Python client.",
+    "github": "github.com/priyanair-oss",
+    "notable_projects": [
+      "Order matching engine (Go, 50k RPS, sub-millisecond latency)",
+      "Real-time reconciliation pipeline (Kafka, Python)",
+      "Migrated monolith to microservices across 6 services"
+    ]
+  },
+  {
+    "name": "Marcus Williams",
+    "years_experience": 6,
+    "current_title": "Backend Engineer II",
+    "current_company": "CloudBase Inc.",
+    "education": "B.S. Computer Science, Georgia Tech",
+    "skills": ["Python", "PostgreSQL", "RabbitMQ", "Docker", "CI/CD", "Redis"],
+    "background": "Built and maintained internal developer platform services handling 8k RPS. Owns the CI/CD infrastructure for a 40-person engineering org. Strong PostgreSQL query optimisation background — reduced p95 latency by 60% on a reporting pipeline. No fintech experience but has worked in high-availability SaaS environments.",
+    "github": "github.com/mwilliams-dev",
+    "notable_projects": [
+      "Internal developer portal (Python, FastAPI, PostgreSQL)",
+      "CI/CD platform (GitHub Actions, Docker, Kubernetes)",
+      "Query optimisation project (PostgreSQL, reduced p95 by 60%)"
+    ]
+  },
+  {
+    "name": "Sofia Reyes",
+    "years_experience": 4,
+    "current_title": "Software Engineer",
+    "current_company": "DataStream Labs",
+    "education": "M.S. Computer Science, Universidad Autónoma de Madrid",
+    "skills": ["Python", "Kafka", "PostgreSQL", "Docker", "FastAPI"],
+    "background": "3 years in a data engineering role building streaming pipelines with Kafka and Flink. Recently transitioned to backend engineering. Strong Python skills, solid understanding of distributed systems concepts from academic background. No production Go experience. Has not mentored others but wrote internal engineering wiki.",
+    "github": "github.com/sofiareyes-eng",
+    "notable_projects": [
+      "Real-time clickstream pipeline (Kafka, Flink, 15k events/sec)",
+      "REST API for analytics dashboard (FastAPI, PostgreSQL)",
+      "Internal engineering wiki and runbook library"
+    ]
+  },
+  {
+    "name": "James Thornton",
+    "years_experience": 9,
+    "current_title": "Principal Engineer",
+    "current_company": "Apex Trading Systems",
+    "education": "B.S. Electrical Engineering, University of Michigan",
+    "skills": ["Go", "C++", "PostgreSQL", "Kafka", "Kubernetes", "Terraform", "Docker"],
+    "background": "9 years in trading infrastructure with deep fintech expertise. Architected a derivatives pricing engine in Go and C++ running at 100k+ RPS. Co-authored two internal RFCs on distributed system resilience. Led and grew a team of 8 engineers. Open-source contributor to CNCF projects. Strong technical leader but has expressed interest in individual contributor roles going forward.",
+    "github": "github.com/jthorn-infra",
+    "notable_projects": [
+      "Derivatives pricing engine (Go, C++, 100k+ RPS)",
+      "Distributed resilience RFC (CNCF patterns)",
+      "Team growth from 3 to 8 engineers over 4 years"
+    ]
+  },
+  {
+    "name": "Aisha Kamara",
+    "years_experience": 5,
+    "current_title": "Backend Engineer",
+    "current_company": "Nexus Payments",
+    "education": "B.Sc. Computer Science, University of Lagos",
+    "skills": ["Python", "Go", "PostgreSQL", "RabbitMQ", "Docker", "Redis", "CI/CD"],
+    "background": "5 years building payment processing APIs in fintech. Owns a Python + Go service processing 12k RPS for cross-border payment routing. Wrote company-wide coding standards guide. Mentored 2 junior engineers. No Kubernetes in production, but completed CKA certification. No open-source contributions.",
+    "github": "github.com/aishadev",
+    "notable_projects": [
+      "Cross-border payment routing API (Python, Go, 12k RPS)",
+      "Company-wide coding standards guide",
+      "RabbitMQ-based async job processor for payment retries"
+    ]
+  }
+]
